@@ -2,10 +2,10 @@ import os
 import glob
 import openai
 import textract
-
+## sk-GyxMM5gH2rTkA1TMWDeuhT3BlbkFJbFwQHojjL5VIltlYjgAI
 class chatbot:
     def __init__(self):
-        self.openai_api_key = os.getenv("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")
+        self.openai_api_key = os.getenv("OpenAI_API_KEY")
         self.chat_history = []
     
     def append_to_chat_history(self, message):
