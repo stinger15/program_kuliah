@@ -1,0 +1,11 @@
+GoalPos:2048 PresPos:1695 PresVel:0
+GoalPos:2098 PresPos:1702 PresVel:1
+GoalPos:2148 PresPos:1696 PresVel:0
+GoalPos:2198 PresPos:1694 PresVel:0
+GoalPos:2248 PresPos:1694 PresVel:0
+GoalPos:2298 PresPos:1694 PresVel:0
+GoalPos:2348 PresPos:1694 PresVel:1
+GoalPos:2398 PresPos:1694 PresVel:1
+GoalPos:2448 PresPos:1694 PresVel:1
+GoalPos:2498 PresPos:1694 PresVel:0
+GoalPos:2048 PresPos:1695 PresVel:1

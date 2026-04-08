@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Frank+Ruhl+Libre:wght@300..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+    
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Nama Perusahaan</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Tentang Kami</a></li>
+                    <li><a href="#team">Tim</a></li>
+                    <li><a href="#services">Layanan</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home">
+        <div class="container">
+            <img src="photos_2.jpg" alt="">
+            <h2>Selamat Datang di Perusahaan Kami</h2>
+            <p>Solusi terbaik untuk kebutuhan bisnis Anda.</p>
+            <a href="#contact" class="cta-button">Hubungi Kami</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>Tentang Kami</h2>
+            <p>Kami adalah perusahaan yang bergerak di bidang XYZ...</p>
+        </div>
+    </section>
+
+    <section id="team">
+        <div class="container">
+            <h2>Tim Kami</h2>
+            <div class="team-container">
+                <div class="team-member">
+                    <img src="Susilo.jpeg" alt="Anggota Tim 1">
+                    <h3>Susilo Kristiaji S.E,M.Ak</h3>
+                    <p>Founder</p>
+                </div>
+                <div class="team-member">
+                    <img src="" alt="Anggota Tim 2">
+                    <h3>Lionita Septiani S.Ak</h3>
+                    <p>ANAK 1</p>
+                </div>
+                <div class="team-member">
+                    <img src="ferdian.jpg" alt="Anggota Tim 3">
+                    <h3>Ferdian Nicholas S.T</h3>
+                    <p>IT</p>
+                </div>
+                <div class="team-member">
+                    <img src="team4.jpg" alt="Anggota Tim 4">
+                    <h3>Nama 4</h3>
+                    <p>Posisi 4</p>
+                </div>
+                <div class="team-member">
+                    <img src="team5.jpg" alt="Anggota Tim 5">
+                    <h3>Nama 5</h3>
+                    <p>Posisi 5</p>
+                </div>
+                <div class="team-member">
+                    <img src="team6.jpg" alt="Anggota Tim 6">
+                    <h3>Nama 6</h3>
+                    <p>Posisi 6</p>
+                </div>
+                <div class="team-member">
+                    <img src="team7.jpg" alt="Anggota Tim 7">
+                    <h3>Nama 7</h3>
+                    <p>Posisi 7</p>
+                </div>
+                <div class="team-member">
+                    <img src="team8.jpg" alt="Anggota Tim 8">
+                    <h3>Nama 8</h3>
+                    <p>Posisi 8</p>
+                </div>
+                <div class="team-member">
+                    <img src="team9.jpg" alt="Anggota Tim 9">
+                    <h3>Nama 9</h3>
+                    <p>Posisi 9</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <h2>Layanan Kami</h2>
+            <ul>
+                <li>Jasa Konsultasi</li>
+                <li>Pengembangan Produk</li>
+                <li>Layanan Pelanggan</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Hubungi Kami</h2>
+            <form action="send-email.php" method="POST">
+                <label for="name">Nama</label>
+                <input type="text" id="name" name="name" required>
+            
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            
+                <label for="message">Pesan</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            
+                <button type="submit">Kirim</button>
+            </form>          
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 KAP SKR. Semua Hak Dilindungi.</p>
+        </div>
+    </footer>
+</body>
+</html>

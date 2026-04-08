@@ -1,0 +1,1 @@
+bash Miniforge3-Linux-x86_64.sh -h
